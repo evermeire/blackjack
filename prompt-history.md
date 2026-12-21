@@ -15,3 +15,7 @@ The prompts typed to build this project, word for word. Times are Pacific (Ameri
 ## 2026-12-20, 7:54 PM
 
 > Can you create a file named “prompt-history.md” and store all the prompts I type with their date/times.
+
+## 2026-12-20, 7:59 PM
+
+> I just made the git repo public and set pages.
